@@ -1,34 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="9feb1687-e489-49d0-96ff-586bf20a2f7c" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/mini_agent_test1.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Get_weather_api_process/JWT_Create.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Get_weather_api_process/gen_key.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Get_weather_api_process/readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/memory/FES_readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/memory/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/memory/long_term.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/memory/long_term_readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/memory/manager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/memory/short_term.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/weather_plugin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/skills/demo.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/skills/get_weather/SKILL.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/file_tool.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/get_city_id.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/get_weather.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/sandbox.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/web_tool.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
+    <list default="true" id="9feb1687-e489-49d0-96ff-586bf20a2f7c" name="更改" comment="1">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -217,6 +191,19 @@
       <option name="presentableId" value="Default" />
       <updated>1774096798650</updated>
     </task>
+    <task id="LOCAL-00001" summary="1">
+      <option name="closed" value="true" />
+      <created>1774938594209</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774938594209</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="1" />
+    <option name="LAST_COMMIT_MESSAGE" value="1" />
   </component>
 </project>
