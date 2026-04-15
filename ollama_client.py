@@ -30,12 +30,16 @@
 
 
 import json
-import os
 import requests
+from config import CONFIG
 
-API_BASE_URL = os.getenv("LLM_API_BASE", "https://api.openai.com/v1/chat/completions")
-API_KEY = os.getenv("LLM_API_KEY", "")
-MODEL_NAME = os.getenv("LLM_MODEL", "gpt-4.1-mini")
+LLM = CONFIG["llm"]
+
+API_BASE_URL = LLM["api_base"]
+API_KEY = LLM["api_key"]
+MODEL_NAME = LLM["model"]
+
+
 
 def ollama_chat(messages, tools=None):
     headers = {
@@ -72,7 +76,7 @@ def ollama_chat(messages, tools=None):
 
     data = resp.json()
 
-    # 适配成你 agent.py 现在使用的结构
+    # ===== 适配返回结构 =====
     choice = data["choices"][0]["message"]
 
     adapted = {
